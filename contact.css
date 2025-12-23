@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f5f7fa, #ffffff);
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 25px 0;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #1e73be;
+}
+
+.header nav {
+    margin-top: 10px;
+}
+
+.header nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #555;
+    font-size: 15px;
+}
+
+.header nav a:hover,
+.header nav a.active {
+    color: #1e73be;
+    font-weight: bold;
+}
+
+/* CONTENT */
+.content {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 60px auto;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+    width: 420px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+.card h2 {
+    text-align: center;
+    color: #1e73be;
+    margin-bottom: 20px;
+}
+
+/* FORM */
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #1e73be;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background: #1e73be;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #155a96;
+}
